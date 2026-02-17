@@ -1,0 +1,134 @@
+{% extends "_template.html" %}
+{% block content %}
+
+<!-- Breadcrumb -->
+<div class="golf-breadcrumb">
+  <a href="/index.html">Home</a> &nbsp;/&nbsp;
+  <a href="/catalog.html">Collection</a> &nbsp;/&nbsp;
+  {{ putter.name }}
+</div>
+
+<!-- Product Detail -->
+<section class="golf-detail">
+  <div class="golf-container">
+    <div class="slds-grid slds-wrap">
+      <!-- Image Column -->
+      <div class="slds-col slds-size--1-of-1 slds-medium-size--1-of-2 slds-p-right--large slds-m-bottom--large">
+        <div class="golf-detail__image-area">
+          <div class="golf-detail__image-placeholder">Putter Image</div>
+        </div>
+      </div>
+
+      <!-- Info Column -->
+      <div class="slds-col slds-size--1-of-1 slds-medium-size--1-of-2">
+        {% if putter.badge %}
+        <span class="slds-badge" style="background: #c5a55a; color: #1a2a1a; font-weight: 600; margin-bottom: 12px; display: inline-block;">{{ putter.badge }}</span>
+        {% endif %}
+        <p class="golf-card__category" style="margin-bottom: 4px;">{{ putter.category }}</p>
+        <h1 style="font-size: 2rem; font-weight: 300; color: #1a2a1a; margin-bottom: 16px;">{{ putter.name }}</h1>
+        <div class="golf-detail__price">{{ putter.price }}</div>
+        <p class="golf-detail__description">{{ putter.description }}</p>
+
+        <a href="javascript:void(0);" class="golf-hero__cta" style="margin-bottom: 16px;">Add to Cart</a>
+        <p style="font-size: 0.8125rem; color: #6b7280; margin-top: 16px;">Free shipping on all orders. 30-day satisfaction guarantee.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Specs & Features -->
+<section class="golf-section golf-section--cream">
+  <div class="golf-container">
+    <div class="slds-grid slds-wrap">
+      <!-- Specifications -->
+      <div class="slds-col slds-size--1-of-1 slds-medium-size--1-of-2 slds-p-right--large slds-m-bottom--large">
+        <h2 style="font-size: 1.5rem; font-weight: 300; color: #1a2a1a; margin-bottom: 24px;">Specifications</h2>
+        <table class="golf-spec-table">
+          <tr>
+            <td>Head Weight</td>
+            <td>{{ specs.headWeight }}</td>
+          </tr>
+          <tr>
+            <td>Length</td>
+            <td>{{ specs.length }}</td>
+          </tr>
+          <tr>
+            <td>Loft</td>
+            <td>{{ specs.loft }}</td>
+          </tr>
+          <tr>
+            <td>Lie Angle</td>
+            <td>{{ specs.lieAngle }}</td>
+          </tr>
+          <tr>
+            <td>Toe Hang</td>
+            <td>{{ specs.toeHang }}</td>
+          </tr>
+          <tr>
+            <td>Head Material</td>
+            <td>{{ specs.headMaterial }}</td>
+          </tr>
+          <tr>
+            <td>Face Insert</td>
+            <td>{{ specs.insert }}</td>
+          </tr>
+          <tr>
+            <td>Finish</td>
+            <td>{{ specs.finish }}</td>
+          </tr>
+          <tr>
+            <td>Grip</td>
+            <td>{{ specs.gripType }}</td>
+          </tr>
+          <tr>
+            <td>Balance</td>
+            <td>{{ specs.balance }}</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- Features -->
+      <div class="slds-col slds-size--1-of-1 slds-medium-size--1-of-2">
+        <h2 style="font-size: 1.5rem; font-weight: 300; color: #1a2a1a; margin-bottom: 24px;">Key Features</h2>
+        {% for feature in features %}
+        <div class="golf-feature">
+          <h3 class="golf-feature__title">{{ feature.title }}</h3>
+          <p class="golf-feature__text">{{ feature.description }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="golf-section">
+  <div class="golf-container">
+    <h2 class="golf-section__title">Customer Reviews</h2>
+    <p class="golf-section__subtitle">What golfers are saying about the {{ putter.name }}</p>
+    <div class="slds-grid slds-wrap slds-grid--align-center" style="max-width: 800px; margin: 0 auto;">
+      {% for review in reviews %}
+      <div class="slds-col slds-size--1-of-1 slds-p-around--small">
+        <div class="golf-review">
+          <div class="golf-review__stars">
+            {% for i in range(0, review.rating) %}&#9733;{% endfor %}{% for i in range(review.rating, 5) %}&#9734;{% endfor %}
+          </div>
+          <p class="golf-review__text">"{{ review.text }}"</p>
+          <span class="golf-review__author">{{ review.author }}</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="golf-cta-banner">
+  <div class="golf-container">
+    <h2 class="golf-cta-banner__title">Explore More Putters</h2>
+    <p class="golf-cta-banner__text">Find the model that matches your stroke and style.</p>
+    <a href="/catalog.html" class="golf-hero__cta">View Full Collection</a>
+  </div>
+</section>
+
+{% endblock %}

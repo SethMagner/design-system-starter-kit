@@ -1,0 +1,72 @@
+{
+  "pageTitle": "Putter Collection",
+  "pageSubtitle": "Find the putter engineered for your stroke",
+  "putters": [
+    {
+      "name": "Apex Blade",
+      "slug": "apex-blade",
+      "category": "Blade",
+      "price": "$349",
+      "weight": "340g",
+      "length": "34\"",
+      "material": "304 Stainless Steel",
+      "description": "A classic blade design with a precision-milled face for exceptional feel and feedback on every putt.",
+      "badge": "Best Seller"
+    },
+    {
+      "name": "Meridian Mallet",
+      "slug": "meridian-mallet",
+      "category": "Mallet",
+      "price": "$399",
+      "weight": "355g",
+      "length": "35\"",
+      "material": "6061 Aluminum / Steel",
+      "description": "High-MOI mallet with perimeter weighting for maximum forgiveness on off-center strikes.",
+      "badge": "New"
+    },
+    {
+      "name": "Phantom Arc",
+      "slug": "phantom-arc",
+      "category": "Blade",
+      "price": "$379",
+      "weight": "345g",
+      "length": "34\"",
+      "material": "Carbon Steel",
+      "description": "Designed for players with a slight arc stroke. Toe hang balanced for natural rotation through impact.",
+      "badge": ""
+    },
+    {
+      "name": "Vortex Half-Mallet",
+      "slug": "vortex-half-mallet",
+      "category": "Half-Mallet",
+      "price": "$369",
+      "weight": "350g",
+      "length": "34\"",
+      "material": "303 Stainless Steel",
+      "description": "The perfect blend of blade feel and mallet stability. A versatile design that suits a wide range of strokes.",
+      "badge": "Staff Pick"
+    },
+    {
+      "name": "Eclipse Face-Balanced",
+      "slug": "eclipse-face-balanced",
+      "category": "Mallet",
+      "price": "$429",
+      "weight": "360g",
+      "length": "35\"",
+      "material": "Multi-Material Titanium",
+      "description": "Fully face-balanced for straight-back-straight-through strokes. Deep CG placement for a pure roll.",
+      "badge": "Tour Proven"
+    },
+    {
+      "name": "Classic Anser",
+      "slug": "classic-anser",
+      "category": "Blade",
+      "price": "$299",
+      "weight": "335g",
+      "length": "34\"",
+      "material": "Soft Carbon Steel",
+      "description": "Timeless heel-toe weighted blade inspired by the most iconic putter shape in golf history.",
+      "badge": ""
+    }
+  ]
+}

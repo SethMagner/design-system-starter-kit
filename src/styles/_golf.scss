@@ -1,0 +1,639 @@
+// ============================================================
+// Golf Putter Site Custom Styles
+// ============================================================
+
+// Brand Colors
+$golf-dark: #1a2a1a;
+$golf-green: #2d5a27;
+$golf-green-light: #4a8c3f;
+$golf-gold: #c5a55a;
+$golf-gold-light: #d4bc7c;
+$golf-cream: #f5f2eb;
+$golf-white: #ffffff;
+$golf-gray: #6b7280;
+$golf-gray-light: #e5e7eb;
+
+// ---- Hero Section ----
+.golf-hero {
+  background: linear-gradient(135deg, $golf-dark 0%, $golf-green 100%);
+  color: $golf-white;
+  padding: 80px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(ellipse at 30% 50%, rgba($golf-green-light, 0.3) 0%, transparent 70%);
+    pointer-events: none;
+  }
+}
+
+.golf-hero__title {
+  font-size: 3rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.golf-hero__subtitle {
+  font-size: 1.25rem;
+  font-weight: 300;
+  color: $golf-gold-light;
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.golf-hero__cta {
+  display: inline-block;
+  background: $golf-gold;
+  color: $golf-dark;
+  padding: 14px 40px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+  position: relative;
+
+  &:hover {
+    background: $golf-gold-light;
+    transform: translateY(-1px);
+    color: $golf-dark;
+    text-decoration: none;
+  }
+}
+
+// ---- Section Layouts ----
+.golf-section {
+  padding: 60px 40px;
+
+  &--cream {
+    background: $golf-cream;
+  }
+
+  &--dark {
+    background: $golf-dark;
+    color: $golf-white;
+  }
+
+  &--green {
+    background: $golf-green;
+    color: $golf-white;
+  }
+}
+
+.golf-section__title {
+  font-size: 1.75rem;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.golf-section__subtitle {
+  font-size: 1rem;
+  color: $golf-gray;
+  text-align: center;
+  margin-bottom: 48px;
+  font-weight: 300;
+
+  .golf-section--dark &,
+  .golf-section--green & {
+    color: rgba($golf-white, 0.7);
+  }
+}
+
+// ---- Product Cards ----
+.golf-card {
+  background: $golf-white;
+  border: 1px solid $golf-gray-light;
+  padding: 0;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  &:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+  }
+}
+
+.golf-card__image {
+  background: linear-gradient(135deg, #e8e8e8 0%, #f5f5f5 100%);
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.golf-card__image-placeholder {
+  width: 120px;
+  height: 120px;
+  border: 2px solid $golf-gray-light;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    width: 48px;
+    height: 48px;
+    opacity: 0.3;
+  }
+}
+
+.golf-card__body {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.golf-card__category {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $golf-green;
+  margin-bottom: 4px;
+}
+
+.golf-card__name {
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: $golf-dark;
+  margin-bottom: 8px;
+}
+
+.golf-card__description {
+  font-size: 0.875rem;
+  color: $golf-gray;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.golf-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid $golf-gray-light;
+}
+
+.golf-card__price {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: $golf-dark;
+}
+
+.golf-card__link {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: $golf-green;
+  text-decoration: none;
+
+  &:hover {
+    color: $golf-green-light;
+    text-decoration: underline;
+  }
+}
+
+// ---- Badge ----
+.golf-badge {
+  display: inline-block;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  background: $golf-gold;
+  color: $golf-dark;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+// ---- Value Props ----
+.golf-value {
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.golf-value__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: $golf-green;
+  color: $golf-white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.golf-value__title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: $golf-dark;
+}
+
+.golf-value__text {
+  font-size: 0.875rem;
+  color: $golf-gray;
+  line-height: 1.5;
+}
+
+// ---- Stats Row ----
+.golf-stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 48px;
+  padding: 40px 0;
+}
+
+.golf-stat {
+  text-align: center;
+}
+
+.golf-stat__value {
+  font-size: 2.5rem;
+  font-weight: 300;
+  color: $golf-gold;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.golf-stat__label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba($golf-white, 0.7);
+}
+
+// ---- Spec Table ----
+.golf-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+
+  tr {
+    border-bottom: 1px solid $golf-gray-light;
+  }
+
+  td {
+    padding: 12px 16px;
+    font-size: 0.875rem;
+
+    &:first-child {
+      font-weight: 600;
+      color: $golf-dark;
+      width: 40%;
+    }
+
+    &:last-child {
+      color: $golf-gray;
+    }
+  }
+}
+
+// ---- Feature Blocks ----
+.golf-feature {
+  padding: 24px;
+  border-left: 3px solid $golf-gold;
+  margin-bottom: 24px;
+  background: $golf-white;
+}
+
+.golf-feature__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: $golf-dark;
+  margin-bottom: 8px;
+}
+
+.golf-feature__text {
+  font-size: 0.875rem;
+  color: $golf-gray;
+  line-height: 1.6;
+}
+
+// ---- Reviews ----
+.golf-review {
+  padding: 24px;
+  background: $golf-white;
+  border: 1px solid $golf-gray-light;
+  margin-bottom: 16px;
+}
+
+.golf-review__stars {
+  color: $golf-gold;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.golf-review__text {
+  font-size: 0.875rem;
+  color: $golf-gray;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.golf-review__author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: $golf-dark;
+}
+
+// ---- Technology Cards ----
+.golf-tech {
+  padding: 32px;
+  background: rgba($golf-white, 0.05);
+  border: 1px solid rgba($golf-white, 0.1);
+  height: 100%;
+}
+
+.golf-tech__title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: $golf-gold;
+}
+
+.golf-tech__text {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: rgba($golf-white, 0.8);
+}
+
+// ---- Page Header Override ----
+.golf-page-header {
+  background: $golf-cream;
+  padding: 40px;
+  border-bottom: 1px solid $golf-gray-light;
+  text-align: center;
+}
+
+.golf-page-header__title {
+  font-size: 2rem;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  color: $golf-dark;
+  margin-bottom: 8px;
+}
+
+.golf-page-header__subtitle {
+  font-size: 1rem;
+  color: $golf-gray;
+  font-weight: 300;
+}
+
+// ---- Breadcrumb ----
+.golf-breadcrumb {
+  padding: 12px 40px;
+  font-size: 0.8125rem;
+  color: $golf-gray;
+  background: $golf-white;
+  border-bottom: 1px solid $golf-gray-light;
+
+  a {
+    color: $golf-green;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+// ---- Footer ----
+.golf-footer {
+  background: $golf-dark;
+  color: rgba($golf-white, 0.6);
+  padding: 48px 40px 24px;
+}
+
+.golf-footer__brand {
+  font-size: 1.125rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  color: $golf-white;
+  margin-bottom: 8px;
+}
+
+.golf-footer__tagline {
+  font-size: 0.8125rem;
+  color: rgba($golf-white, 0.5);
+  margin-bottom: 24px;
+}
+
+.golf-footer__links {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  a {
+    color: rgba($golf-white, 0.6);
+    text-decoration: none;
+    font-size: 0.875rem;
+
+    &:hover {
+      color: $golf-gold;
+    }
+  }
+}
+
+.golf-footer__heading {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba($golf-white, 0.4);
+  margin-bottom: 16px;
+}
+
+.golf-footer__bottom {
+  border-top: 1px solid rgba($golf-white, 0.1);
+  padding-top: 24px;
+  margin-top: 24px;
+  font-size: 0.75rem;
+  text-align: center;
+  color: rgba($golf-white, 0.4);
+}
+
+// ---- Navigation Override ----
+.golf-nav {
+  background: $golf-dark;
+  border-bottom: 1px solid rgba($golf-white, 0.1);
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+.golf-nav__brand {
+  font-size: 1rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $golf-white;
+  text-decoration: none;
+
+  &:hover {
+    color: $golf-gold;
+    text-decoration: none;
+  }
+}
+
+.golf-nav__links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 32px;
+}
+
+.golf-nav__link {
+  color: rgba($golf-white, 0.7);
+  text-decoration: none;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+  line-height: 60px;
+
+  &:hover,
+  &--active {
+    color: $golf-gold;
+    text-decoration: none;
+  }
+}
+
+.golf-nav-spacer {
+  height: 60px;
+}
+
+// ---- Content Wrapper ----
+.golf-content {
+  min-height: calc(100vh - 60px);
+}
+
+// ---- Utility ----
+.golf-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.golf-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.golf-grid__col--3 {
+  flex: 1 1 calc(33.333% - 16px);
+  min-width: 280px;
+}
+
+.golf-grid__col--4 {
+  flex: 1 1 calc(25% - 18px);
+  min-width: 220px;
+}
+
+// ---- Detail Page ----
+.golf-detail {
+  padding: 48px 40px;
+}
+
+.golf-detail__price {
+  font-size: 2rem;
+  font-weight: 300;
+  color: $golf-dark;
+  margin-bottom: 16px;
+}
+
+.golf-detail__description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: $golf-gray;
+  margin-bottom: 32px;
+}
+
+.golf-detail__image-area {
+  background: linear-gradient(135deg, #e8e8e8 0%, #f5f5f5 100%);
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.golf-detail__image-placeholder {
+  width: 200px;
+  height: 200px;
+  border: 2px solid $golf-gray-light;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.4;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: $golf-gray;
+}
+
+// ---- CTA Banner ----
+.golf-cta-banner {
+  background: linear-gradient(135deg, $golf-green 0%, $golf-dark 100%);
+  padding: 60px 40px;
+  text-align: center;
+  color: $golf-white;
+}
+
+.golf-cta-banner__title {
+  font-size: 1.75rem;
+  font-weight: 300;
+  margin-bottom: 16px;
+}
+
+.golf-cta-banner__text {
+  font-size: 1rem;
+  color: rgba($golf-white, 0.7);
+  margin-bottom: 32px;
+  font-weight: 300;
+}

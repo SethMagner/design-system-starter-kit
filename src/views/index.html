@@ -1,51 +1,171 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Salesforce Lightning Design System Starter Kit</title>
-  <link rel="icon" type="image/png" href="/favicon.png" />
-  <meta name="robots" content="noindex, nofollow" />
+{% extends "_template.html" %}
+{% block content %}
 
-  <!-- Prototype styles -->
-  <link rel="stylesheet" href="/styles/index.css" />
-</head>
-<body>
-  <div class="slds-p-around--large slds-container--center slds-container--small">
-    <h1 class="slds-text-heading--large">
-      Welcome to the Design System Starter Kit
-    </h1>
-    <p class="slds-text-body--regular slds-m-vertical--large">A rapid prototyping environment using the <a href="https://www.lightningdesignsystem.com">Lightning Design System</a>, brought to you by <a href="https://twitter.com/SalesforceUX">Salesforce UX</a>.</p>
-
-    <img src="/assets/img-efficiency.svg" alt="" />
-
-    <h2 class="slds-text-heading--medium slds-m-top--large">Get Started</h2>
-    <p class="slds-text-body--regular slds-m-top--large">Edit files in the <a href="https://github.com/salesforce-ux/design-system-starter-kit/tree/master/src"><code>src</code> directory</a> to start building your prototype.</p>
-    <p class="slds-text-body--regular slds-m-top--large">Lightning Design System component documentation and markup available at: <a href="https://www.lightningdesignsystem.com">https://www.lightningdesignsystem.com</a>.</p>
-    <hr />
-    <h2 class="slds-text-heading--medium slds-m-top--large">Example Prototype</h2>
-    <p class="slds-text-body--regular slds-m-top--large slds-m-bottom--small">We’ve put together a prototype to show you what the starter kit is capable of, have a look!</p>
-    <p><a href="/example.html" class="slds-button slds-button--brand">Example Prototype</a></p>
-    <hr />
-    <h2 class="slds-text-heading--medium slds-m-top--large">Dreamforce Workshop Tutorial</h2>
-    <p class="slds-text-body--regular slds-m-top--large slds-m-bottom--small">Learn how to design in the browser with the Dreamforce 2016 tutorial, “Rapid prototyping with the Design System Starter Kit and UI Kit”.</p>
-    <p>
-      <a href="http://sfdcworkshop.com/workshop/rapid-prototyping-with-slds/" class="slds-button slds-button--brand">Dreamforce Tutorial</a>
-      <a href="/workshop.html" class="slds-button slds-button--neutral">DIY Boilerplate</a>
-      <a href="/workshop-done.html" class="slds-button slds-button--neutral">Result</a>
-    </p>
-    <hr />
-    <h2 class="slds-text-heading--medium slds-m-top--large">Feedback and Questions</h2>
-    <p class="slds-text-body--regular slds-m-top--large slds-m-bottom--small">Ask questions about prototyping using the design system, report issues about the starter kit… <a href="https://github.com/salesforce-ux/design-system-starter-kit/">on the GitHub repository</a>.</p>
-    <hr />
-    <h2 class="slds-text-heading--medium slds-m-top--large">See Also</h2>
-    <p class="slds-text-body--regular slds-m-top--large slds-m-bottom--small">More comfortable designing in <a href="https://www.sketchapp.com/">Sketch</a>? Try the <a href="https://github.com/salesforce-ux/design-system-ui-kit/">Design System UI Kit</a>.</p>
-
+<!-- Hero Section -->
+<section class="golf-hero">
+  <div class="golf-container">
+    <h1 class="golf-hero__title">Precision Putters</h1>
+    <p class="golf-hero__subtitle">Engineered for the Perfect Roll</p>
+    <a href="/catalog.html" class="golf-hero__cta">Shop the Collection</a>
   </div>
+</section>
 
-  <script src="/scripts/app.js"></script>
-  <script src="/scripts/vendor/svg4everybody.min.js"></script>
-  <script>svg4everybody();</script>
-</body>
-</html>
+<!-- Value Propositions -->
+<section class="golf-section">
+  <div class="golf-container">
+    <h2 class="golf-section__title">Why Precision Putters?</h2>
+    <p class="golf-section__subtitle">Every detail matters when it counts most</p>
+    <div class="slds-grid slds-wrap slds-grid--align-center">
+      <div class="slds-col slds-size--1-of-1 slds-medium-size--1-of-3 slds-p-around--medium">
+        <div class="golf-value">
+          <div class="golf-value__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <circle cx="12" cy="12" r="6" />
+              <circle cx="12" cy="12" r="2" />
+            </svg>
+          </div>
+          <h3 class="golf-value__title">CNC Precision Milled</h3>
+          <p class="golf-value__text">Every face milled to 0.001" tolerances for consistent ball speed and true roll across the entire hitting surface.</p>
+        </div>
+      </div>
+      <div class="slds-col slds-size--1-of-1 slds-medium-size--1-of-3 slds-p-around--medium">
+        <div class="golf-value">
+          <div class="golf-value__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" />
+              <path d="M2 17l10 5 10-5" />
+              <path d="M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <h3 class="golf-value__title">Multi-Material Design</h3>
+          <p class="golf-value__text">Strategic use of stainless steel, tungsten, and aluminum to optimize CG placement and moment of inertia.</p>
+        </div>
+      </div>
+      <div class="slds-col slds-size--1-of-1 slds-medium-size--1-of-3 slds-p-around--medium">
+        <div class="golf-value">
+          <div class="golf-value__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 20V10" />
+              <path d="M18 20V4" />
+              <path d="M6 20v-4" />
+            </svg>
+          </div>
+          <h3 class="golf-value__title">Tour Proven Results</h3>
+          <p class="golf-value__text">17 professional tour victories and counting. Trusted by players at every level from weekend warriors to major champions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Putters -->
+<section class="golf-section golf-section--cream">
+  <div class="golf-container">
+    <h2 class="golf-section__title">Featured Putters</h2>
+    <p class="golf-section__subtitle">Our most popular models, chosen by the best players</p>
+    <div class="slds-grid slds-wrap slds-grid--align-center">
+      <div class="slds-col slds-size--1-of-1 slds-medium-size--1-of-3 slds-p-around--medium">
+        <div class="golf-card">
+          <div class="golf-card__image">
+            <div class="golf-card__image-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                <circle cx="12" cy="12" r="10" />
+              </svg>
+            </div>
+            <span class="golf-badge">Best Seller</span>
+          </div>
+          <div class="golf-card__body">
+            <span class="golf-card__category">Blade</span>
+            <h3 class="golf-card__name">Apex Blade</h3>
+            <p class="golf-card__description">Classic blade design with a precision-milled face for exceptional feel and feedback.</p>
+            <div class="golf-card__footer">
+              <span class="golf-card__price">$349</span>
+              <a href="/putter-detail.html" class="golf-card__link">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slds-col slds-size--1-of-1 slds-medium-size--1-of-3 slds-p-around--medium">
+        <div class="golf-card">
+          <div class="golf-card__image">
+            <div class="golf-card__image-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                <circle cx="12" cy="12" r="10" />
+              </svg>
+            </div>
+            <span class="golf-badge">New</span>
+          </div>
+          <div class="golf-card__body">
+            <span class="golf-card__category">Mallet</span>
+            <h3 class="golf-card__name">Meridian Mallet</h3>
+            <p class="golf-card__description">High-MOI mallet with perimeter weighting for maximum forgiveness on off-center strikes.</p>
+            <div class="golf-card__footer">
+              <span class="golf-card__price">$399</span>
+              <a href="/catalog.html" class="golf-card__link">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slds-col slds-size--1-of-1 slds-medium-size--1-of-3 slds-p-around--medium">
+        <div class="golf-card">
+          <div class="golf-card__image">
+            <div class="golf-card__image-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                <circle cx="12" cy="12" r="10" />
+              </svg>
+            </div>
+            <span class="golf-badge">Tour Proven</span>
+          </div>
+          <div class="golf-card__body">
+            <span class="golf-card__category">Mallet</span>
+            <h3 class="golf-card__name">Eclipse Face-Balanced</h3>
+            <p class="golf-card__description">Fully face-balanced for straight-back-straight-through strokes with deep CG for pure roll.</p>
+            <div class="golf-card__footer">
+              <span class="golf-card__price">$429</span>
+              <a href="/catalog.html" class="golf-card__link">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 32px;">
+      <a href="/catalog.html" class="golf-hero__cta">View Full Collection</a>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="golf-section golf-section--dark">
+  <div class="golf-container">
+    <div class="golf-stats">
+      <div class="golf-stat">
+        <div class="golf-stat__value">0.001"</div>
+        <div class="golf-stat__label">Milling Tolerance</div>
+      </div>
+      <div class="golf-stat">
+        <div class="golf-stat__value">40%</div>
+        <div class="golf-stat__label">Less Distance Dispersion</div>
+      </div>
+      <div class="golf-stat">
+        <div class="golf-stat__value">17</div>
+        <div class="golf-stat__label">Tour Victories</div>
+      </div>
+      <div class="golf-stat">
+        <div class="golf-stat__value">100%</div>
+        <div class="golf-stat__label">CNC Milled Faces</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="golf-cta-banner">
+  <div class="golf-container">
+    <h2 class="golf-cta-banner__title">Find Your Perfect Putter</h2>
+    <p class="golf-cta-banner__text">Every stroke matters. Discover the putter engineered for your game.</p>
+    <a href="/catalog.html" class="golf-hero__cta">Browse Collection</a>
+  </div>
+</section>
+
+{% endblock %}

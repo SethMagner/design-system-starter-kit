@@ -1,0 +1,56 @@
+{
+  "putter": {
+    "name": "Apex Blade",
+    "category": "Blade Putter",
+    "price": "$349",
+    "description": "The Apex Blade is our flagship blade putter, engineered for golfers who demand precision and feel. Every surface has been CNC-milled from a single block of 304 Stainless Steel, delivering unmatched consistency and a soft, responsive feel at impact.",
+    "badge": "Best Seller"
+  },
+  "specs": {
+    "headWeight": "340g",
+    "length": "34\"",
+    "loft": "3.0\u00b0",
+    "lieAngle": "70\u00b0",
+    "toeHang": "25\u00b0",
+    "headMaterial": "304 Stainless Steel",
+    "insert": "Deep Diamond Groove Milled Face",
+    "finish": "Tour Satin",
+    "gripType": "Precision Tour Pistol",
+    "balance": "Mid-Hang (Slight Arc)"
+  },
+  "features": [
+    {
+      "title": "CNC Milled Face",
+      "description": "Precision-machined grooves create consistent ball speed across the entire face, reducing distance variability on mishits by up to 40%."
+    },
+    {
+      "title": "Tungsten Sole Weights",
+      "description": "Interchangeable tungsten weights in the sole allow fine-tuning of swing weight and feel to match your personal preference."
+    },
+    {
+      "title": "Progressive Groove Depth",
+      "description": "Grooves are deeper at the top of the face and shallower at the bottom, normalizing ball speed regardless of where contact occurs."
+    },
+    {
+      "title": "Tour Satin Finish",
+      "description": "Glare-resistant matte finish reduces reflections at address, helping you maintain focus on alignment."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Mike T.",
+      "rating": 5,
+      "text": "Best blade putter I've ever rolled. The feel off the face is incredible - soft but with enough feedback to know exactly where you hit it."
+    },
+    {
+      "author": "Sarah K.",
+      "rating": 5,
+      "text": "Dropped 3 putts per round within the first week. The alignment line and milling quality are top-notch."
+    },
+    {
+      "author": "James R.",
+      "rating": 4,
+      "text": "Outstanding build quality and the tungsten weights are a nice touch. Would love to see a 33-inch option in the future."
+    }
+  ]
+}

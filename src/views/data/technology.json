@@ -1,0 +1,28 @@
+{
+  "pageTitle": "Our Technology",
+  "pageSubtitle": "The science behind the perfect putt",
+  "technologies": [
+    {
+      "name": "Precision CNC Milling",
+      "description": "Every putter face is machined on 5-axis CNC mills to tolerances of 0.001 inches. This ensures every groove is identical, delivering repeatable ball speeds and consistent roll characteristics across the entire face."
+    },
+    {
+      "name": "Progressive Groove Technology",
+      "description": "Our variable-depth face grooves are deeper near the top of the face and shallower at the bottom. This normalizes launch conditions and ball speed regardless of vertical strike location, reducing distance dispersion by up to 40%."
+    },
+    {
+      "name": "Multi-Material Construction",
+      "description": "Strategic use of stainless steel, tungsten, and aluminum allows us to optimize the center of gravity and moment of inertia independently. The result is a putter that is both forgiving and responsive."
+    },
+    {
+      "name": "Tungsten Weighting System",
+      "description": "Interchangeable tungsten sole weights let you customize swing weight from D1 to D7. Fine-tune the feel and balance of your putter to perfectly match your stroke tempo and personal preference."
+    }
+  ],
+  "stats": [
+    { "value": "0.001\"", "label": "Milling Tolerance" },
+    { "value": "40%", "label": "Less Distance Dispersion" },
+    { "value": "17", "label": "Tour Victories" },
+    { "value": "100%", "label": "CNC Milled Faces" }
+  ]
+}
